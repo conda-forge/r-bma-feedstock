@@ -3,7 +3,7 @@
 
 package:
   name: r-bma
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d50b1b0c8f2595911cc3745e0f5ceff1faa5592d6df4543f075dba5a34684e60
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
